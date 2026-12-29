@@ -1,0 +1,13 @@
+t1=("tuple",False,3.2,1)
+print(t1)
+t2=(4,6,2,8,3,1)
+print(t2)
+t2=t2+(9,)
+print(t2)
+t3=(50,10,60,70,50)
+print(t3.count(50))
+t4=(2,4,3,5,4,6,7,8,6,1)
+slce1=t4[3:5]
+print(slce1)
+slce2=t4[:6]
+print(slce2)
